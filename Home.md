@@ -14,8 +14,6 @@ Before reading the Wiki, please see read through the following:
 
 ### Diving Into Depths
 
-- [Technical Overview](./Technical-Overview)
-- [Functional Requirements](./Functional-Requirements)
 - Frontend
 
   - [Frontend Technical Overview](./Frontend-Technical-Overview)
