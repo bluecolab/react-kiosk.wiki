@@ -126,25 +126,4 @@ npx expo-doctor
 
 #### Example
 
-Most often `✖ Validate packages against React Native Directory package metadata` check may throw errors for new dependencies. To add exceptions modify [package.json](../blob/main/react-kiosk/package.json). Add the package to expo.doctor.reactNativeDirectoryCheck.exclude list.
-
-```json
-"expo": {
-    "doctor": {
-      "reactNativeDirectoryCheck": {
-        "exclude": [
-          "react-native-element-dropdown",
-          "moment",
-          "react-native-orientation-locker",
-          "moment",
-          "react-native-navigation-bar",
-          "react-navigation",
-          "react-navigation-stack",
-          "tailwindcss",
-          "luxon",
-          ...more packages here..
-        ]
-      }
-    }
-  },
-```
+Most often `✖ Validate packages against React Native Directory package metadata` check may throw errors for new dependencies. To add exceptions modify [package.json](../blob/main/package.json). Add the package to expo.doctor.reactNativeDirectoryCheck.exclude list.

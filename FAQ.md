@@ -34,12 +34,6 @@ See: https://tailwindcss.com/docs/styling-with-utility-classes
 
 See: https://www.google.com/ 😊
 
-## What API's are we using?
-
-- Blue CoLab API - we really need one..
-- [USGS/HRECOS](https://waterservices.usgs.gov/docs/dv-service/daily-values-service-details/)
-- [OpenWeatherMap](https://openweathermap.org/api)
-
 ## Do the checks matter? Do approvals need to happen?
 
 Yes, the checks and approval help with code quality. But there are no rules in place to stop you from merging without reviews or with issues.
