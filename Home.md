@@ -9,7 +9,6 @@ Welcome to the react-kiosk wiki!
 Before reading the Wiki, please see read through the following:
 
 - General info about project: [README.md](https://github.com/bluecolab/react-kiosk?tab=readme-ov-file#about-the-project).
-- Getting Started with app: [README.md](../blob/main/react-kiosk/README.md)
 
 <hr>
 
