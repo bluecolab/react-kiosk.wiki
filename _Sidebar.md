@@ -1,6 +1,4 @@
 - [Home](./Home)
-- [Technical Overview](./Technical-Overview)
-- [Functional Requirements](./Functional-Requirements)
 - Frontend
   - [Frontend Technical Overview](./Frontend-Technical-Overview)
   - [Dependencies Documentations](./Dependencies-Documentations)
