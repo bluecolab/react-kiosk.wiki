@@ -6,7 +6,7 @@ This is for how to manage the GitHub project itself.
 
 ### Add a new milestone?
 
-Go to: https://github.com/bluecolab/reacrt-kiosk/milestones and click on "New Milestone". The end date can be the end of the semester.
+Go to: https://github.com/bluecolab/react-kiosk/milestones and click on "New Milestone". The end date can be the end of the semester.
 
 ### Add a new sprint?
 
@@ -14,7 +14,7 @@ Go to: https://github.com/orgs/bluecolab/projects/15/settings/fields/204250693 a
 
 ### Add a new label?
 
-Go to: https://github.com/bluecolab/reacrt-kiosk/labels amd click on "New Label".
+Go to: https://github.com/bluecolab/react-kiosk/labels amd click on "New Label".
 
 ### Add a new priority?
 

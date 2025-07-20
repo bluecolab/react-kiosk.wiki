@@ -7,10 +7,10 @@ You can change the filter so it selects the sprint you are in so you can screens
 At the end of each sprint remember to:
 
 - Release a new version of the app:
-  - Bump: https://github.com/bluecolab/reacrt-kiosk/blob/9b345f453e84b4711495e9120a148608feba60bd/react-kiosk/app.config.json#L5
-  - Bump: https://github.com/bluecolab/reacrt-kiosk/blob/9b345f453e84b4711495e9120a148608feba60bd/react-kiosk/package.json#L3
-  - Update: https://github.com/bluecolab/reacrt-kiosk/blob/main/react-kiosk/app/(tabs)/settings/versionHistory.tsx
-  - How to release both on Android & GitHub: https://github.com/bluecolab/reacrt-kiosk/wiki/Frontend-Build-and-Deployment#building-and-deploying-app---android
+  - Bump: https://github.com/bluecolab/react-kiosk/blob/9b345f453e84b4711495e9120a148608feba60bd/react-kiosk/app.config.json#L5
+  - Bump: https://github.com/bluecolab/react-kiosk/blob/9b345f453e84b4711495e9120a148608feba60bd/react-kiosk/package.json#L3
+  - Update: https://github.com/bluecolab/react-kiosk/blob/main/react-kiosk/app/(tabs)/settings/versionHistory.tsx
+  - How to release both on Android & GitHub: https://github.com/bluecolab/react-kiosk/wiki/Frontend-Build-and-Deployment#building-and-deploying-app---android
 - Move any sprint tasks that were not finished into the next sprint
 - Hold a [retro](https://www.atlassian.com/team-playbook/plays/retrospective):
   - What went well?

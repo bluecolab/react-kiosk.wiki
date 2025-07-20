@@ -6,7 +6,7 @@ When a PR is opened, several checks run to check the quality of the code:
 
 ## YAML File
 
-**See**: https://github.com/bluecolab/reacrt-kiosk/blob/main/.github/workflows/check_build.yml
+**See**: https://github.com/bluecolab/react-kiosk/blob/main/.github/workflows/check_build.yml
 
 ## Preview
 
@@ -72,7 +72,7 @@ Automatically fixable errors can be fixed with:
 npm run format
 ```
 
-Here, installing the [recommended extensions](https://github.com/bluecolab/reacrt-kiosk/tree/main/react-kiosk#recommended-software) will help. Going to problem files they may offer suggestions on fixes (hover over errors and click on quick fixes).
+Here, installing the [recommended extensions](https://github.com/bluecolab/react-kiosk/tree/main/react-kiosk#recommended-software) will help. Going to problem files they may offer suggestions on fixes (hover over errors and click on quick fixes).
 
 Additionally this repo has special config files which will auto-format your code, if you have the extensions installed.
 
@@ -108,7 +108,7 @@ npx cspell .
 
 **Resolution**: Please look into the error log after running the above command.
 
-Here, installing the [recommended extensions](https://github.com/bluecolab/reacrt-kiosk/tree/main/react-kiosk#recommended-software) will help. A blue underline will appear for miss-spelt words. It will offer potential fixes or offer to add the word to `config: react-kiosk/.cspell.json`. You can manually add custom words to that file as well.
+Here, installing the [recommended extensions](https://github.com/bluecolab/react-kiosk/tree/main/react-kiosk#recommended-software) will help. A blue underline will appear for miss-spelt words. It will offer potential fixes or offer to add the word to `config: react-kiosk/.cspell.json`. You can manually add custom words to that file as well.
 
 <hr />
 
