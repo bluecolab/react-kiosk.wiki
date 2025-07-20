@@ -14,7 +14,7 @@ Three workarounds are implemented to fix issues. In the future once these packag
 
 2. We are over-riding the version of `@shopify/react-native-skia` used by `victory-native` 2.0.0-next.4 - see here: [victory-native-xl#556](https://github.com/FormidableLabs/victory-native-xl/issues/556).
 
-3. Expo-Doctor may throw a `✖ Validate packages against React Native Directory package metadata` error for new dependencies. To add exceptions we[package.json](../blob/main/aquawatch_mobile_app/package.json). The packages are added to expo.doctor.reactNativeDirectoryCheck.exclude list. Add more as follows:
+3. Expo-Doctor may throw a `✖ Validate packages against React Native Directory package metadata` error for new dependencies. To add exceptions we[package.json](../blob/main/react-kiosk/package.json). The packages are added to expo.doctor.reactNativeDirectoryCheck.exclude list. Add more as follows:
 
 ```json
 "expo": {

@@ -40,7 +40,7 @@ We use [file-based navigation](https://docs.expo.dev/router/basics/core-concepts
 Please follow this structure when creating new files:
 
 ```
-aquawatch_mobile_app - Parent folder, for all sob-directories and config files
+react-kiosk - Parent folder, for all sob-directories and config files
 ├───app - For all app pages and navigation related files
 │   └───(tabs) - Our main navigation pattern, all pages should be under this directory
 ├───assets - For all images, icons, and fonts

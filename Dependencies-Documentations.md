@@ -4,7 +4,7 @@ All dependencies are found in the project's `package.json`.
 
 ### Adding New Dependencies
 
-1. Make sure your terminal is in the `aquawatch_mobile_app` directory.
+1. Make sure your terminal is in the `react-kiosk` directory.
 2. To install dependencies run the following command:
    ```bash
    npx expo install <package-name>
@@ -16,7 +16,7 @@ All dependencies are found in the project's `package.json`.
 
 ### Updating Dependencies
 
-1. Make sure your terminal is in the `aquawatch_mobile_app` directory.
+1. Make sure your terminal is in the `react-kiosk` directory.
 2. To update dependencies run the following command and follow prompts:
    ```bash
    npx expo install --check
@@ -29,7 +29,7 @@ All dependencies are found in the project's `package.json`.
 ### Removing Dependencies
 
 1. Verify you are not using the dependency. Note there are some expo dependencies that we d
-2. Make sure your terminal is in the `aquawatch_mobile_app` directory.
+2. Make sure your terminal is in the `react-kiosk` directory.
 3. To update expo run the following command:
    ```bash
    npm uninstall <package-name>
@@ -39,7 +39,7 @@ All dependencies are found in the project's `package.json`.
 
 Getting funky errors with dependencies? Expect it to work but it doesn't? Start with:
 
-1. Make sure your terminal is in the `aquawatch_mobile_app` directory.
+1. Make sure your terminal is in the `react-kiosk` directory.
 2. Clear the bundler cache and start:
    ```bash
    npx expo start -c
@@ -64,7 +64,7 @@ Getting funky errors with dependencies? Expect it to work but it doesn't? Start 
 
 At times Expo made have major version updates (i.e. 52->53). In that case:
 
-1. Make sure your terminal is in the `aquawatch_mobile_app` directory.
+1. Make sure your terminal is in the `react-kiosk` directory.
 2. To update Expo run the following command:
    ```bash
    npx expo install expo@latest

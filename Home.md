@@ -8,8 +8,8 @@ Welcome to the react-kiosk wiki!
 
 Before reading the Wiki, please see read through the following:
 
-- General info about project: [README.md](https://github.com/bluecolab/BlueColab_MobileDataViz?tab=readme-ov-file#about-the-project).
-- Getting Started with app: [README.md](../blob/main/aquawatch_mobile_app/README.md)
+- General info about project: [README.md](https://github.com/bluecolab/reacrt-kiosk?tab=readme-ov-file#about-the-project).
+- Getting Started with app: [README.md](../blob/main/react-kiosk/README.md)
 
 <hr>
 
@@ -46,5 +46,5 @@ You can edit the Wiki in GitHub.
 Alternatively you can clone this repo:
 
 ```
-git clone https://github.com/bluecolab/BlueColab_MobileDataViz.wiki.git
+git clone https://github.com/bluecolab/react-kiosk.wiki.git
 ```

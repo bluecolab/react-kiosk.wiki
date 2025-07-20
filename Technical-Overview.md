@@ -30,11 +30,11 @@ First and foremost is the app. Outside of the app, we use three different servic
 2. [_USGS Waterservices API_](https://waterservices.usgs.gov/docs/dv-service/daily-values-service-details/) - Used to fetch data for non-Choate Pond locations, including but not limited New York City, Piermont, West Point, Poughkeepsite, Albany, Choes, Gowanda, and Botanical Garden/Bronx River.
 
    1. API calls are made directly from the application.
-   2. Check the status of the API: https://github.com/bluecolab/BlueColab_MobileDataViz/tree/main/health_checks
+   2. Check the status of the API: https://github.com/bluecolab/reacrt-kiosk/tree/main/health_checks
 
 3. [_OpenWeather_](https://openweathermap.org/current) - Service used to gather current Air Quality Index (AQI).
    1. API calls are made directly from the application
-   2. To change the look, edit the corresponding file in [aquawatch_mobile_app](../blob/main/aquawatch_mobile_app).
+   2. To change the look, edit the corresponding file in [react-kiosk](../blob/main/react-kiosk).
 
 #### Content provider:
 

@@ -8,7 +8,7 @@ Building (preparation for deployment) is handled by [GitHub Actions](https://doc
 
 - Google Developer Account
   - Additional Requirements (beyond the usual like name, email):
-    - Privacy Policy (https://bluecolab.github.io/BlueColab_MobileDataViz/, edit the policy [here](../blob/main/website/index.html))
+    - Privacy Policy (https://bluecolab.github.io/reacrt-kiosk/, edit the policy [here](../blob/main/website/index.html))
     - Website (okurakeng.github.io)
     - Feedback Form (https://docs.google.com/forms/d/1EiEnmUMdi-9sctza0u7vyeFb72yeLmUnjuCL5ABabn0/edit)
 - Expo Developer Account
@@ -18,14 +18,14 @@ Building (preparation for deployment) is handled by [GitHub Actions](https://doc
 
 ## YAML File
 
-See: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/workflows/frontend_build.yml
+See: https://github.com/bluecolab/reacrt-kiosk/blob/main/.github/workflows/frontend_build.yml
 
 ## Building an Android Store Build
 
 ### Automatic Builds
 
 1. Test locally
-2. Open a PR that has frontend changes. Must be in `aquawatch_mobile_app` directory.
+2. Open a PR that has frontend changes. Must be in `react-kiosk` directory.
 3. Merge the PR into `main`.
 4. Pull the `main` branch into the branch called `app-build-branch`. (Run `git pull origin main`).
 5. Fix any merge conflicts.

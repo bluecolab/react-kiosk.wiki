@@ -2,7 +2,7 @@
 
 ## Why is ... not working?
 
-Please make sure you terminal is always in the `aquawatch_mobile_app` directory before running `npm install` or `npx expo start` etc..
+Please make sure you terminal is always in the `react-kiosk` directory before running `npm install` or `npx expo start` etc..
 
 ## I'm running in the correct directory. The app is taking a long time to load...?
 

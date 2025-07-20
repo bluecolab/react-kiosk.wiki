@@ -6,7 +6,7 @@ When a PR is opened, several checks run to check the quality of the code:
 
 ## YAML File
 
-**See**: https://github.com/bluecolab/BlueColab_MobileDataViz/blob/main/.github/workflows/check_build.yml
+**See**: https://github.com/bluecolab/reacrt-kiosk/blob/main/.github/workflows/check_build.yml
 
 ## Preview
 
@@ -16,15 +16,13 @@ A failed test will look like this:
 
 Depending on where you navigate from, clicking on the error or click on details will offer the reason for failure and possible fixes.
 
-See: https://github.com/bluecolab/BlueColab_MobileDataViz/actions/runs/16132762583/job/45523127260
-
 ## Order of Checks
 
 <img alt="image" src="https://github.com/user-attachments/assets/ba36f9af-9563-4576-bef5-425e3314416f" />
 
 ## Running All Checks Locally
 
-Run the follow command in the `aquawatch_mobile_app` directory:
+Run the follow command in the `react-kiosk` directory:
 
 ```
 npm test
@@ -46,7 +44,7 @@ npm test
 
 **Purpose**: Installs dependencies needed for later checks. It does validate to make sure all packages are compatible with each other.
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the follow command in the `react-kiosk` directory:
 
 ```
 npm install
@@ -60,7 +58,7 @@ npm install
 
 **Purpose**: Checks the code formatting and also statically checks for potential errors.
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the follow command in the `react-kiosk` directory:
 
 ```
 npm run lint
@@ -74,7 +72,7 @@ Automatically fixable errors can be fixed with:
 npm run format
 ```
 
-Here, installing the [recommended extensions](https://github.com/bluecolab/BlueColab_MobileDataViz/tree/main/aquawatch_mobile_app#recommended-software) will help. Going to problem files they may offer suggestions on fixes (hover over errors and click on quick fixes).
+Here, installing the [recommended extensions](https://github.com/bluecolab/reacrt-kiosk/tree/main/react-kiosk#recommended-software) will help. Going to problem files they may offer suggestions on fixes (hover over errors and click on quick fixes).
 
 Additionally this repo has special config files which will auto-format your code, if you have the extensions installed.
 
@@ -84,7 +82,7 @@ Additionally this repo has special config files which will auto-format your code
 
 **Purpose**: Checks dependencies for any known vulnerabilities.
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the follow command in the `react-kiosk` directory:
 
 ```
 npm audit
@@ -102,7 +100,7 @@ npm audit fix
 
 **Purpose**: Checks apps for spelling errors.
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the follow command in the `react-kiosk` directory:
 
 ```
 npx cspell .
@@ -110,7 +108,7 @@ npx cspell .
 
 **Resolution**: Please look into the error log after running the above command.
 
-Here, installing the [recommended extensions](https://github.com/bluecolab/BlueColab_MobileDataViz/tree/main/aquawatch_mobile_app#recommended-software) will help. A blue underline will appear for miss-spelt words. It will offer potential fixes or offer to add the word to `config: aquawatch_mobile_app/.cspell.json`. You can manually add custom words to that file as well.
+Here, installing the [recommended extensions](https://github.com/bluecolab/reacrt-kiosk/tree/main/react-kiosk#recommended-software) will help. A blue underline will appear for miss-spelt words. It will offer potential fixes or offer to add the word to `config: react-kiosk/.cspell.json`. You can manually add custom words to that file as well.
 
 <hr />
 
@@ -118,7 +116,7 @@ Here, installing the [recommended extensions](https://github.com/bluecolab/BlueC
 
 **Purpose**: This command performs checks and analyzes the project's codebase for common issues in app config and package.json files, dependency compatibility, configuration files, and the overall health of the project. Learn more: [Expo Doctor](https://docs.expo.dev/develop/tools/#expo-doctor).
 
-**Local testing**: Run the follow command in the `aquawatch_mobile_app` directory:
+**Local testing**: Run the follow command in the `react-kiosk` directory:
 
 ```
 npx expo-doctor
@@ -128,7 +126,7 @@ npx expo-doctor
 
 #### Example
 
-Most often `✖ Validate packages against React Native Directory package metadata` check may throw errors for new dependencies. To add exceptions modify [package.json](../blob/main/aquawatch_mobile_app/package.json). Add the package to expo.doctor.reactNativeDirectoryCheck.exclude list.
+Most often `✖ Validate packages against React Native Directory package metadata` check may throw errors for new dependencies. To add exceptions modify [package.json](../blob/main/react-kiosk/package.json). Add the package to expo.doctor.reactNativeDirectoryCheck.exclude list.
 
 ```json
 "expo": {
