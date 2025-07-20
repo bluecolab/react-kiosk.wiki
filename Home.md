@@ -1,6 +1,6 @@
 ## Welcome
 
-Welcome to the BlueColab_MobileDataViz wiki!
+Welcome to the react-kiosk wiki!
 
 <hr>
 
