@@ -4,6 +4,8 @@ Builds are done via [GitHub Actions](https://docs.github.com/en/actions).
 
 # Deployment (initial setup)
 
+Before: Make sure in your repo's Actions settings, "Workflow permissions" is set to "Read and write permissions".
+
 1. Fork the repo
 2. Rename `.github/workflows/build-kiosk.yml` to `.github/workflows/.build-kiosk.yml`.
 3. Commit and push to repo
