@@ -5,6 +5,7 @@
   - [Configs](./Config)
   - [Code Checks](./Code-Checks)
   - [Build & Deployment](./Frontend-Build-and-Deployment)
+  - [On‐kiosk testing](./On‐kiosk-testing)
 - Development
   - [Onboarding](./Onboarding)
 - Other
