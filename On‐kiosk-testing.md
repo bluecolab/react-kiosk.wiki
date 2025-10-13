@@ -24,3 +24,5 @@ Find the IPv4 address:
 ```
 
 Then on the kiosk go to: 10.xx.xx.xx:8081
+
+This is the best way to test. Consider pulling up a chair and sitting a few feet away from the kiosk and see what works and not.
