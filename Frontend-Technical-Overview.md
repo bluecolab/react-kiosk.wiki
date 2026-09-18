@@ -8,13 +8,15 @@ The tech stack is list of all the languages, frameworks, UI components etc. we u
   - [TypeScript](https://www.typescriptlang.org/)
 - Library <abbr title="Libraries are pre-written code that helps you create apps. In this case the main library we use for this app is React.">&#9432;</abbr>
   - [React](https://react.dev) <abbr title="React is the library used to help create the interactive and responsive UIs. It splits the App into components (parts) and if data changes or user interacts it is able to efficiently update them.">&#9432;</abbr>
-- Framework + UI Components <abbr title="A framework provides additional tools, APIs, and libraries to make development easier.">&#9432;</abbr> - [React Native](https://reactnative.dev/) <abbr title="React Native builds on top of React. Instead of making components browser based, it instead converts them to components that are native to your phone. By itself it's still bare bones.
-  ">&#9432;</abbr> - [Expo](https://expo.dev/) <abbr title="Expo builds on top of React Native and handles all of the setup and configuration normally required. It also provides the ability to get camera or location in a much easier fashion.It also provides helpful tools lke the Expo Go app or Expo EAS services which help make development easier.">&#9432;</abbr>
-  ">&#9432;</abbr> - [Victory Native](https://commerce.nearform.com/open-source/victory-native/) <abbr title="Victory (Victory-Native) is used to create the line and gauge chart.   
+- Framework + UI Components <abbr title="A framework provides additional tools, APIs, and libraries to make development easier.">&#9432;</abbr> 
+    - [React Native](https://reactnative.dev/) <abbr title="React Native builds on top of React. Instead of making components browser based, it instead converts them to components that are native to your phone. By itself it's still bare bones.
+  ">&#9432;</abbr> 
+    - [Expo](https://expo.dev/) <abbr title="Expo builds on top of React Native and handles all of the setup and configuration normally required. It also provides the ability to get camera or location in a much easier fashion.It also provides helpful tools lke the Expo Go app or Expo EAS services which help make development easier.">&#9432;</abbr>
   ">&#9432;</abbr>
 - Styling <abbr title="Styling helps control how the app looks, make it visually appealing.
-  ">&#9432;</abbr> - [React Native Styles](https://reactnative.dev/docs/style) <abbr title="React Native styling.">&#9432;</abbr>
-- Routing <abbr title="How users navigate the app.">&#9432;</abbr>
+  ">&#9432;</abbr> 
+    - [Tailwind](https://tailwindcss.com/docs/installation/using-vite) + [Nativewind](https://www.nativewind.dev/) <abbr title="Tailwind is a way of creating inline styling. Helps condense the amount of CSS you would need to write. Nativewind is the version of Tailwind built for React Native apps.">&#9432;</abbr>
+- Routing <abbr title="How users navigate the app.">&#9432;</abbr>- Routing <abbr title="How users navigate the app.">&#9432;</abbr>
   - [Expo Router](https://docs.expo.dev/router/introduction/) <abbr title="Enables file-based navigation.">&#9432;</abbr>
 - Local Previewing
   - [Expo CLI](https://docs.expo.dev/more/expo-cli/) <abbr title="Expo provides many tools to help with testing and previewing.">&#9432;</abbr>
